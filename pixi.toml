@@ -5,7 +5,7 @@
 
 [workspace]
 name = "vega-cli-feedstock"
-version = "2026.12.2"  # conda-smithy version used to generate this file
+version = "2026.12.22"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/vega-cli-feedstock"
 authors = ["@conda-forge/vega-cli"]
 channels = ["conda-forge"]
